@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <link rel="stylesheet" href="css/style.css">
+     <script src="Js/main.js" defer></script>
+     <script src="Js/Navigation.js" defer></script>
+     <header id="Header">
+    <h1>Первый сайт с использованием Js</h1>
+    <nav>
+     <ul>
+    <li><a href="index.html">Главная</a></li>
+     <li><a href="about.html">О нас</a></li>
+    <li><a href="contact.html">Контакты</a></li>
+    </ul>
+     </nav>
+    </header>
+     <main>
+        <section class="blog-posts">
+    <h2>Блог</h2>
+
+    <div class="search-container">
+      <input type="text" id="post-search" placeholder="Найти пост по названию...">
+      <div class="sort-options">
+        <label for="sort-by">Сортировать по:</label>
+        <select id="sort-by">
+          <option value="date-New">Дата (сначала новые)</option>
+          <option value="date-Old">Дата (сначала старые)</option>
+          <option value="views-Lowest">Просмотры (по убыванию)</option>
+          <option value="views-Highest">Просмотры (по возрастанию)</option>
+        </select>
+      </div>
+    </div>
+    <div id="posts-list">
+    </div>
+  </section>
+</main>
+     </main>
+
+     <footer id="Footer">
+        <p>© 2026 Все права защищены.</p>
+        <p>Текущая дата: </p>
+    </footer>
+</body>
+</html>
